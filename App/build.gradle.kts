@@ -14,6 +14,13 @@ android {
         versionCode = 1
         versionName = "1.0"
     }
+    sourceSets {
+        getByName("main") {
+            manifest.srcFile("Src/Main/AndroidManifest.xml")
+            java.setSrcDirs(listOf("Src/Main/Java"))
+            assets.setSrcDirs(listOf("Src/Main/Assets"))
+        }
+    }
 
     buildTypes {
         release {
