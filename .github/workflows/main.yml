@@ -1,8 +1,8 @@
-name: Build APK Absensi Digital Madrasah-ku
+name: Build Debug APK
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ main ]
   workflow_dispatch:
 
 jobs:
@@ -10,25 +10,30 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout kode proyek
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Setup JDK 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
-          distribution: 'temurin'
           java-version: '17'
+          distribution: 'temurin'
 
       - name: Setup Gradle 8.7
-        uses: gradle/actions/setup-gradle@v4
+        uses: gradle/actions/setup-gradle@v6
         with:
           gradle-version: '8.7'
 
+      - name: Pasang Keystore Tetap
+        run: |
+          mkdir -p "$HOME/.android"
+          echo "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" | base64 -d > "$HOME/.android/debug.keystore"
+
       - name: Build Debug APK
-        run: gradle assembleDebug --no-daemon
+        run: gradle assembleDebug
 
       - name: Upload File APK
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Absensi-Digital-Madrasah-ku-APK
           path: "**/outputs/apk/debug/*.apk"
-          if-no-files-found: error
+
