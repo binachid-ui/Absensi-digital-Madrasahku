@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Kubah & Gerbang Madrasah -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5.5"
+        android:strokeLineJoin="round"
+        android:pathData="M54,20 C41,29 30,39 30,50 L30,78 C30,81.3 32.7,84 36,84 L72,84 C75.3,84 78,81.3 78,78 L78,50 C78,39 67,29 54,20 Z" />
+    <!-- Titik Puncak Kubah -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,11 A3,3 0 1,0 54,17 A3,3 0 1,0 54,11 Z" />
+    <!-- Tanda Centang Absensi -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M42.5,57.5 L50.5,65.5 L66.5,48.5" />
+</vector>
