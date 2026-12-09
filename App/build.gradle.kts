@@ -7,19 +7,16 @@ android {
     namespace = "id.madrasahku.absensi"
     compileSdk = 34
 
+    base {
+        archivesName.set("Absensi-Digital-Madrasah-ku")
+    }
+
     defaultConfig {
         applicationId = "id.madrasahku.absensi"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0"
-    }
-    sourceSets {
-        getByName("main") {
-            manifest.srcFile("Src/Main/AndroidManifest.xml")
-            java.setSrcDirs(listOf("Src/Main/Java"))
-            assets.setSrcDirs(listOf("Src/Main/Assets"))
-        }
+        versionCode = 2
+        versionName = "1.1"
     }
 
     buildTypes {
